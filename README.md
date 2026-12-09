@@ -11,6 +11,8 @@ The website includes:
 - benefits of joining the class
 - social media links for Facebook, Instagram, and TikTok
 - a strong call-to-action to message Hannah directly
+- canonical, Open Graph, social preview, favicon, and local-business structured metadata
+- `robots.txt` and `sitemap.xml` for search-engine discovery
 
 ## Project files
 - `index.html` — page structure and content
